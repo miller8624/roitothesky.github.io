@@ -1,7 +1,15 @@
 # Visions N Vibrations preview
 
-Buildless HTML and CSS for design review. Booking uses direct email and phone links.
+This is a standalone, buildless site. The HTML, stylesheet, typeface and images are local to this directory. Booking links open email or a phone dialer. Upcoming events link to Facebook. Four additional original gallery photos are referenced via Squarespace’s image CDN for this revision; download them into the site directory before the Cloudflare cutover.
 
-For the Cloudflare cutover, remove the preview robots tag, preserve the domain email records, and redirect the old Squarespace paths. Map /schedule to /#events, /gallery and /equipment to /#gallery, /testimonials to /#reviews, and /contact to /#contact.
+After design approval, publish this directory as the site root on Cloudflare Pages. Remove the preview robots tag from index.html in the production copy. Redirect the existing Squarespace paths to their corresponding sections:
 
-The portrait, logo, and lighting photo are from the original site. The hero artwork is illustrative.
+| Existing path | Destination |
+| --- | --- |
+| /schedule | /#events |
+| /gallery | /#gallery |
+| /equipment | /#gallery |
+| /testimonials | /#reviews |
+| /contact | /#contact |
+
+Confirm the existing domain mail records before the DNS cutover. The logo, portrait and lighting image are from the original VNVDJ site. The hero image is illustrative.
