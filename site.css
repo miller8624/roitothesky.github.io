@@ -237,7 +237,7 @@ h2 {
 }
 .section-intro h2 { text-wrap: initial; }
 
-.section-intro > p, .about-copy {
+.section-intro > p {
   font-size: clamp(1rem, 1.4vw, 1.16rem);
   color: var(--muted);
   text-wrap: pretty;
@@ -351,10 +351,6 @@ h2 {
 .service-sales::before { inset: 13px 12px 17px 10px; border: solid; border-width: 0 2px 2px; transform: skewX(-12deg); }
 .service-sales::after { width: 4px; height: 4px; top: 27px; left: 12px; border-radius: 50%; background: currentColor; box-shadow: 12px 0; }
 
-.about { display: grid; grid-template-columns: 1fr 1.25fr; gap: 18px clamp(30px, 6vw, 110px); align-items: start; }
-.about h2 { text-wrap: initial; }
-.about-copy { max-width: 55ch; }
-.about-copy p + p { margin-top: 16px; }
 
 .contact-panel, .case-footer-cta {
   padding: clamp(34px, 6.6vw, 86px);
@@ -440,7 +436,7 @@ h2 {
   .proof dl > div + div { padding-left: 10px; }
   .proof dt { font-size: clamp(1.19rem, 4.8vw, 2.04rem); letter-spacing: -.07em; }
   .proof dd { font-size: .76rem; }
-  .section-intro, .about, .case-body { grid-template-columns: minmax(0, 1fr); }
+  .section-intro, .case-body { grid-template-columns: minmax(0, 1fr); }
   .featured-grid, .hop-feature { grid-template-columns: minmax(0, 1fr); gap: 15px; }
   .hop-feature { gap: 0; margin-top: 15px; }
   .hop-feature > img { min-height: 0; max-height: none; aspect-ratio: 1.78; }
@@ -545,30 +541,3 @@ h2 {
   font: 800 clamp(2.25rem, 6vw, 5rem)/1.05 var(--heading);
   letter-spacing: -.055em;
 }
-
-.team-grid {
-  grid-column: 1 / -1;
-  display: grid;
-  grid-template-columns: minmax(0, 640px);
-  margin-top: 16px;
-}
-.team-card {
-  display: flex;
-  align-items: center;
-  gap: clamp(14px, 3vw, 26px);
-  padding: clamp(18px, 3vw, 32px);
-  border: 1px solid var(--rule);
-  border-radius: 16px;
-  background: #fff;
-}
-.team-card img {
-  width: clamp(70px, 9vw, 116px);
-  height: auto;
-  aspect-ratio: 1;
-  object-fit: cover;
-  border-radius: 50%;
-  flex: none;
-}
-.team-card h3 { font-size: clamp(1.2rem, 2vw, 1.6rem); line-height: 1.2; }
-.team-card p { color: var(--muted); font-size: .93rem; margin-top: 4px; }
-.team-card .team-role { color: var(--blue); font-weight: 700; }
