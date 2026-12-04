@@ -155,6 +155,7 @@ h2 { font-size: clamp(2.25rem, 4.55vw, 4.65rem); }
 .cash-notice .icon { width: 2.4rem; height: 2.4rem; color: var(--amber); }
 .cash-notice strong { display: block; color: var(--amber); font-size: 1.12rem; }
 .beer-key { color: var(--muted); }
+.beer-key + .beer-group { margin-top: .85rem; }
 .pairing-box { margin-top: .6rem; padding: .4rem .65rem; background: #eef1e7; border: 1px solid #dce2d2; }
 .pairing-label { margin-bottom: .15rem; font-size: .75rem; font-weight: 750; }
 .pairing-box .icon, .beer-award .icon { color: var(--copper); }
