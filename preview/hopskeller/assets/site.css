@@ -162,7 +162,13 @@ h2 { font-size: clamp(2.25rem, 4.55vw, 4.65rem); }
 .event-date { display: grid; flex: none; width: 3.35rem; text-align: center; border: 1px solid var(--copper); color: var(--copper); background: var(--white); }
 .event-date span { background: var(--copper); color: var(--white); font-size: .7rem; font-weight: 800; text-transform: uppercase; letter-spacing: .1em; }
 .event-date strong { font: 700 1.65rem/1.25 var(--serif); padding: .1rem; }
-.home-events .upcoming-closure p { margin: .3rem 0 0; }
+.home-events .upcoming-closure p { margin: .3rem 0 0; line-height: 1.4; }
+.upcoming-closure time, .event-hours { white-space: nowrap; }
+@media (max-width: 480px) {
+  .upcoming-closure { gap: .75rem; }
+  .upcoming-closure .event-date { width: 2.8rem; }
+  .home-events .upcoming-closure p { font-size: .9rem; }
+}
 .beer-group { display: flex; align-items: center; gap: .75rem; font-size: .92rem; padding: .8rem 1rem; background: var(--cream); }
 .beer-group:not(:first-of-type) { margin-top: 2.15rem; }
 .beer-group .icon { width: 2rem; height: 1.35rem; outline: 1px solid var(--line); }
