@@ -305,3 +305,21 @@ h2 { font-size: clamp(2.25rem, 4.55vw, 4.65rem); }
 @media (max-width: 660px) {
   .home-extras { grid-template-columns: 1fr; }
 }
+
+.quick-menus { display: none; }
+.menu-feature-band { background: var(--cream); }
+.specials { background: #302620; color: var(--white); border-block: 0; }
+.specials .eyebrow, .specials dt { color: var(--amber); }
+.specials dl > div { border-color: rgb(255 255 255 / .24); }
+.event-venue { display: grid; grid-template-columns: .8fr 1.2fr; align-items: center; gap: clamp(1.5rem, 4vw, 4rem); margin-bottom: clamp(2.5rem, 6vw, 5rem); }
+.event-venue h2 { font-size: clamp(2rem, 4.4vw, 4rem); margin-bottom: .8rem; }
+.event-gallery { display: grid; grid-template-columns: 1.6fr 1fr; gap: .65rem; }
+.event-gallery img { width: 100%; height: clamp(12rem, 26vw, 21rem); object-fit: cover; }
+@media (max-width: 850px) {
+  .quick-menus { display: grid; grid-template-columns: 1fr 1fr; background: var(--white); border-bottom: 1px solid var(--line); }
+  .quick-menus a { display: grid; place-items: center; min-height: 44px; font-weight: 750; }
+  .quick-menus a + a { border-left: 1px solid var(--line); }
+}
+@media (max-width: 660px) {
+  .event-venue { grid-template-columns: 1fr; }
+}
