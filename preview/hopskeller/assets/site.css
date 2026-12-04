@@ -146,11 +146,17 @@ h2 { font-size: clamp(2.25rem, 4.55vw, 4.65rem); }
 .menu-item span { font-weight: 800; font-variant-numeric: tabular-nums; }
 .menu-label { grid-column: 1 / -1; color: var(--copper); text-transform: uppercase; font-size: .79rem; border-bottom: 1px solid var(--line); letter-spacing: .12em; padding: 1.2rem 0 .43rem; }
 .pairing-guide { display: grid; gap: .6rem; margin: 1.55rem 0 1.9rem; padding: 1rem 1.2rem; background: var(--paper); border-left: 3px solid var(--copper); font-size: .92rem; }
+.cash-notice { display: flex; align-items: center; gap: clamp(.7rem, 2vw, 1.1rem); margin: 1.55rem 0 1.9rem; padding: .9rem clamp(.85rem, 3vw, 1.4rem); border-left: 3px solid var(--amber); background: #302620; color: var(--white); }
+.cash-notice .icon { width: 2.4rem; height: 2.4rem; color: var(--amber); }
+.cash-notice strong { display: block; color: var(--amber); font-size: 1.12rem; }
 .beer-key { color: var(--muted); }
 .pairing-box { margin-top: .6rem; padding: .4rem .65rem; background: #eef1e7; border: 1px solid #dce2d2; }
 .pairing-label { margin-bottom: .15rem; font-size: .75rem; font-weight: 750; }
 .pairing-box .icon, .beer-award .icon { color: var(--copper); }
-.upcoming-closure { margin-top: 1rem; }
+.upcoming-closure { display: flex; align-items: flex-start; gap: 1rem; margin-top: 1rem; padding: clamp(.85rem, 2.5vw, 1.4rem); background: var(--paper); border: 1px solid var(--line); }
+.event-date { display: grid; flex: none; width: 3.35rem; text-align: center; border: 1px solid var(--copper); color: var(--copper); background: var(--white); }
+.event-date span { background: var(--copper); color: var(--white); font-size: .7rem; font-weight: 800; text-transform: uppercase; letter-spacing: .1em; }
+.event-date strong { font: 700 1.65rem/1.25 var(--serif); padding: .1rem; }
 .home-events .upcoming-closure p { margin: .3rem 0 0; }
 .beer-group { display: flex; align-items: center; gap: .75rem; font-size: .92rem; padding: .8rem 1rem; background: var(--cream); }
 .beer-group:not(:first-of-type) { margin-top: 2.15rem; }
