@@ -146,10 +146,12 @@ h2 { font-size: clamp(2.25rem, 4.55vw, 4.65rem); }
 .menu-item span { font-weight: 800; font-variant-numeric: tabular-nums; }
 .menu-label { grid-column: 1 / -1; color: var(--copper); text-transform: uppercase; font-size: .79rem; border-bottom: 1px solid var(--line); letter-spacing: .12em; padding: 1.2rem 0 .43rem; }
 .pairing-guide { display: grid; gap: .6rem; margin: 1.55rem 0 1.9rem; padding: 1rem 1.2rem; background: var(--paper); border-left: 3px solid var(--copper); font-size: .92rem; }
-.pairing-key { display: flex; flex-wrap: wrap; gap: .5rem 1.15rem; }
-.pairing-key > span { display: inline-flex; align-items: center; gap: .35rem; }
-.pairing-key .icon, .beer-notes .icon, .food-pairings .icon, .food-pairing-key .icon { color: var(--copper); }
-.beer-key { color: var(--muted); margin: 0; }
+.beer-key { color: var(--muted); }
+.pairing-box { margin-top: .6rem; padding: .4rem .65rem; background: #eef1e7; border: 1px solid #dce2d2; }
+.pairing-label { margin-bottom: .15rem; font-size: .75rem; font-weight: 750; }
+.pairing-box .icon, .beer-award .icon { color: var(--copper); }
+.upcoming-closure { margin-top: 1rem; }
+.home-events .upcoming-closure p { margin: .3rem 0 0; }
 .beer-group { display: flex; align-items: center; gap: .75rem; font-size: .92rem; padding: .8rem 1rem; background: var(--cream); }
 .beer-group:not(:first-of-type) { margin-top: 2.15rem; }
 .beer-group .icon { width: 2rem; height: 1.35rem; outline: 1px solid var(--line); }
@@ -164,14 +166,13 @@ h2 { font-size: clamp(2.25rem, 4.55vw, 4.65rem); }
 .tasting-notes summary::marker { color: var(--copper); }
 .tasting-notes blockquote { margin: .65rem 0 0; padding: .45rem .85rem .55rem; background: var(--paper); border-left: 2px solid var(--copper); }
 .tasting-notes cite { display: block; margin-top: .45rem; font-style: normal; font-weight: 750; color: var(--ink); }
-.beer-notes { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .35rem 1rem; margin: .75rem 0 0; padding: 0; list-style: none; color: var(--muted); font-size: .9rem; }
+.beer-notes { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .35rem 1rem; margin: 0; padding: 0; list-style: none; color: var(--muted); font-size: .9rem; }
 .beer-notes li { display: flex; align-items: baseline; gap: .5rem; }
 .beer-notes li > .icon { align-self: start; margin-top: .17rem; }
 .beer-notes span { font-weight: 500; }
-.beer-notes li:only-child, .beer-notes .beer-award { grid-column: 1 / -1; }
-.beer-notes .beer-award { color: var(--ink); }
-.food-pairing-key, .food-pairings li { display: flex; align-items: center; gap: .55rem; }
-.food-pairings { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .13rem 1rem; margin: .65rem 0 0; padding: 0; list-style: none; color: var(--muted); font-size: .9rem; }
+.beer-notes li:only-child { grid-column: 1 / -1; }
+.food-pairings li { display: flex; align-items: center; gap: .55rem; }
+.food-pairings { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .13rem 1rem; margin: 0; padding: 0; list-style: none; color: var(--muted); font-size: .9rem; }
 .food-pairings li:only-child { grid-column: 1 / -1; }
 .past-beers { margin-top: 2.2rem; border: 1px solid var(--line); padding: .9rem 1rem; background: var(--paper); }
 .past-beers summary { font-weight: 750; cursor: pointer; }
