@@ -94,6 +94,11 @@ h2 { font-size: clamp(2.25rem, 4.55vw, 4.65rem); }
 .subscribe { background: var(--cream); padding: clamp(1.3rem, 4vw, 2.8rem); border-left: 3px solid var(--copper); }
 .subscribe h3 { font: 700 clamp(1.35rem, 2.8vw, 2.15rem)/1.1 var(--serif); letter-spacing: -.04em; }
 .mail-mark { display: inline-grid; place-items: center; color: var(--copper); background: var(--white); border: 1px solid var(--line); width: 3.35rem; height: 3.35rem; margin-bottom: .95rem; }
+.newsletter-form { display: grid; gap: .75rem; }
+.newsletter-form label { display: block; font-size: .9rem; font-weight: 750; margin-bottom: .2rem; }
+.newsletter-form label small { color: var(--muted); font-weight: 400; }
+.newsletter-form input { width: 100%; min-width: 0; padding: .55rem .7rem; border: 1px solid var(--muted); background: var(--white); color: var(--ink); font: inherit; }
+.newsletter-form .button { justify-self: start; cursor: pointer; font-family: inherit; }
 .mail-mark .icon { width: 70%; height: 70%; }
 .mail-art { display: grid; place-items: center; min-height: clamp(10rem, 20vw, 17rem); background: var(--cream); }
 .mail-art .mail-mark { width: clamp(5rem, 10vw, 8.5rem); height: auto; aspect-ratio: 1; margin: 0; transform: rotate(-7deg); }
@@ -319,6 +324,9 @@ h2 { font-size: clamp(2.25rem, 4.55vw, 4.65rem); }
 .specials .eyebrow, .specials dt { color: var(--amber); }
 .specials dl > div { border-color: rgb(255 255 255 / .24); }
 .event-venue { display: grid; grid-template-columns: .8fr 1.2fr; align-items: center; gap: clamp(1.5rem, 4vw, 4rem); margin-bottom: clamp(2.5rem, 6vw, 5rem); }
+.event-venue .eyebrow { color: var(--copper); }
+.event-pricing { padding-bottom: clamp(3.2rem, 6vw, 6rem); }
+.event-pricing > h2:first-child { margin-top: 0; }
 .event-venue h2 { font-size: clamp(2rem, 4.4vw, 4rem); margin-bottom: .8rem; }
 .event-gallery { display: grid; grid-template-columns: 1.6fr 1fr; gap: .65rem; }
 .event-gallery img { width: 100%; height: clamp(12rem, 26vw, 21rem); object-fit: cover; }
